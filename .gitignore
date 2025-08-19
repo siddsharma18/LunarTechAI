@@ -1,0 +1,20 @@
+# Python/OS
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.log
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Misc
+*.swp
+*.swo

@@ -1,0 +1,10 @@
+name,roc_auc,pr_auc,accuracy,early_recall
+LR_tuned@thr,0.643,0.949,0.289,0.857
+LR_baseline@thr,0.665,0.955,0.229,0.857
+BRF_tuned,0.65,0.947,0.675,0.714
+RF_tuned,0.696,0.953,0.759,0.571
+LR_tuned,0.643,0.949,0.687,0.571
+LR_baseline,0.665,0.955,0.675,0.571
+LR_SMOTE,0.662,0.956,0.651,0.571
+EasyEnsemble,0.646,0.948,0.59,0.571
+RF_baseline,0.6,0.935,0.831,0.143
